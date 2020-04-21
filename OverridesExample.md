@@ -1,6 +1,6 @@
 # Overrides Example
 
--o --overrides allows for tags like: x-override-description, which will override siblings with the name after the override defined.
+-o --overrides allows for flags like: x-override-description, which will override siblings with the name after the override defined.
 
 For example ( using -o x-override- ) :
 
